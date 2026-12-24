@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "ChiKareGo2";
+  src: url("./assets/fonts/ChiKareGo2.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pixolde";
+  src: url("./assets/fonts/pixolde/Pixolde.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pixolde";
+  src: url("./assets/fonts/pixolde/Pixolde-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pixolde";
+  src: url("./assets/fonts/pixolde/Pixolde-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ishmeria";
+  src: url("./assets/fonts/ishmeria/Ishmeria.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --color-primary: #9a9bce;
+  --color-primary-container: #2a2c58;
+  --color-outline: #67666e;
+  --color-accent: #6bc5d2;
+  --color-surface: #1c1c1c;
+  --color-surface-container: #24242C;
+  --color-surface-container-low: #1b1b22;
+  --font-chikare: "ChiKareGo2", ui-sans-serif, system-ui, sans-serif;
+  --font-pixolde: "Pixolde", ui-monospace, SFMono-Regular, monospace;
+  --font-ishmeria: "Ishmeria", Georgia, serif;
+}
