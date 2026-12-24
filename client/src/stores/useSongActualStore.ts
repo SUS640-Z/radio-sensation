@@ -1,5 +1,13 @@
 import { create } from "zustand";
 
+interface Song {
+  nombre: string
+  autor: string
+  url: string
+  img: string
+}
+
+
 const useSongActualStore = create(set => ({
   song: {
     nombre: "Creative Control",
@@ -8,7 +16,7 @@ const useSongActualStore = create(set => ({
     img: "https://i.pinimg.com/736x/91/c2/b7/91c2b78922618bdea53b511be50d35a5.jpg"
   },
   actions: {
-    setSongActual: (newSong) => set({song: newSong}),
+    setSongActual: (newSong : Song) => set({song: newSong}),
    }  
 }))
 
