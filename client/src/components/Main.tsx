@@ -1,33 +1,6 @@
-import { useSongs} from "../stores/useSongsStore";
 import { useSongActualControls } from "../stores/useSongActualStore";
+import SongsList from "./SongsList";
 
-const Song = ({ song }) => {
-  const {setSongActual} = useSongActualControls()
-  return (
-    <article onClick={()=>{setSongActual(song)}} className="flex bg-surface-container border border-outline py-2 px-4 gap-2 rounded-2xl hover:border-accent items-center">
-      <img
-        src={song.img ?? "https://via.placeholder.com/50"}
-        className="rounded-xl border border-outline w-12 h-12"
-      />
-      <div>
-        <p className="text-white">{song.nombre}</p>
-        <span className="text-primary text-xs">{song.autor}</span>
-      </div>
-    </article>
-  );
-};
-
-const Songs = () => {
-  const songs = useSongs();
-
-  return (
-    <div className="flex flex-col">
-      {songs.map((song) => (
-        <Song song={song} />
-      ))}
-    </div>
-  );
-};
 
 const Main = () => {
   return (
@@ -48,7 +21,7 @@ const Main = () => {
           </div>
         </div>
       </div>
-      <Songs />
+      <SongsList />
     </main>
   );
 };
