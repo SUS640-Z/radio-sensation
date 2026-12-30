@@ -14,7 +14,7 @@ const SongsList = () => {
   const songs = useSongs();
 
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col gap-4">
       {songs.map((song : Song) => (
         <SongCard song={song} key={song.id} />
       ))}

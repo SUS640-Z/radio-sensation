@@ -1,3 +1,5 @@
+import MenuIcon from "./icons/MenuIcon";
+
 const Logotipo = () => {
   return (
     <div className="flex gap-2">
@@ -22,23 +24,7 @@ const BotonHamburguesa = () => {
       type="button"
       className="border border-outline rounded-xl py-1 px-1 bg-primary-container"
     >
-      <svg
-        className="h-6 w-6 text-accent"
-        fill="currentColor"
-        version="1.1"
-        id="Layer_1"
-        xmlns="http://www.w3.org/2000/svg"
-        xmlns:xlink="http://www.w3.org/1999/xlink"
-        viewBox="0 0 24 24"
-        xml:space="preserve"
-      >
-        <g>
-          <rect x="3" y="5" width="18" height="2" />
-          <rect x="3" y="9" width="18" height="2" />
-          <rect x="3" y="13" width="18" height="2" />
-          <rect x="3" y="17" width="18" height="2" />
-        </g>
-      </svg>
+      <MenuIcon/>
     </button>
   );
 };

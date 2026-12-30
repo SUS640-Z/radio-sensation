@@ -1,4 +1,7 @@
-const SongCard = ({ song } ) => {
+import { useSongActualControls } from "../stores/useSongActualStore";
+
+const SongCard = ({ song }) => {
+  
   const {setSongActual} = useSongActualControls()
   return (
     <article onClick={()=>{setSongActual(song)}} className="flex bg-surface-container border border-outline py-2 px-4 gap-2 rounded-2xl hover:border-accent items-center">
