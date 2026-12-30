@@ -4,12 +4,12 @@ import PlayIcon from "./icons/PlayIcon";
 import PauseIcon from "./icons/PauseIcon";
 
 const Reproductor = () => {
-  const [isPlaying, setIsPlaying] = useState(true);
+  const [isPlaying, setIsPlaying] = useState(false);
   const songActual = useSongActual();
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   const togglePlay = () => {
-    isPlaying ? reproducir() : pausar();
+    !isPlaying ? reproducir() : pausar();
     setIsPlaying(!isPlaying);
   };
 
@@ -44,7 +44,7 @@ const Reproductor = () => {
           className="flex items-center justify-center cursor-pointer"
           onClick={togglePlay}
         >
-          {isPlaying ? <PlayIcon /> : <PauseIcon />}
+          {!isPlaying ? <PlayIcon /> : <PauseIcon />}
         </button>
         <button>Siguiente</button>
       </div>

@@ -1,4 +1,6 @@
 import { create } from "zustand";
+import { useSongs } from "./useSongsStore";
+
 
 interface Song {
   nombre: string
@@ -9,12 +11,7 @@ interface Song {
 
 
 const useSongActualStore = create(set => ({
-  song: {
-    nombre: "Creative Control",
-    autor: "SMG3",
-    url: "/audio/Creative Control.mp3",
-    img: "https://i.pinimg.com/736x/91/c2/b7/91c2b78922618bdea53b511be50d35a5.jpg"
-  },
+  song: null,
   actions: {
     setSongActual: (newSong : Song) => set({song: newSong}),
    }  
